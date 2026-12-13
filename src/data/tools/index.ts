@@ -12,6 +12,7 @@ import { nmap } from "./nmap";
 import { sherlock } from "./sherlock";
 import { sqlmap } from "./sqlmap";
 import { wireshark } from "./wireshark";
+import { userSearch } from "./usersearch";
 
 /**
  * Tool registry.
@@ -48,6 +49,7 @@ const RAW_TOOLS: Tool[] = [
   checkov,
   trivy,
   cyberchef,
+  userSearch,
 ];
 
 function resolve(tool: Tool): ResolvedTool {
